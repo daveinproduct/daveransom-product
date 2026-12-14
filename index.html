@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dave Ransom</title>
+<meta name="claude:search" content="Personal website of Dave Ransom, a product manager for music and education products who also runs a mixing and mastering studio in Denver. The page is laid out like a jazz record sleeve: his career is a track list with running times, Side A for product work and Side B for studio work, with proof numbers, links and contact details. Portfolio, résumé site, about page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout idea: a two-colour record sleeve. Oversized condensed type, one cobalt block per side, career as a track list with running times. Single theme by choice. */
+  --paper:#efece4; --ink:#12110f; --blue:#1a37c9; --blue-deep:#10227e; --soft:#5b574e; --rule:#12110f;
+  --display:'Anton','Haettenschweiler','Impact','Arial Narrow Bold',sans-serif;
+  --body:'Libre Franklin','Franklin Gothic Medium','Helvetica Neue',Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.label{font:800 12px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0;border-bottom:3px solid var(--rule)}
+.top nav{display:flex;gap:22px;flex-wrap:wrap}
+.top nav a{text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
+.top nav a:hover{border-color:var(--blue);color:var(--blue)}
+.name{font:400 clamp(72px,30vw,250px)/.84 var(--display);text-transform:uppercase;color:var(--blue);margin:18px 0 0 -.02em;letter-spacing:-.005em}
+.name span{display:block}
+.name .last{color:var(--ink);text-align:right}
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);padding:clamp(24px,4vw,44px) 0 clamp(32px,5vw,56px);align-items:start}
+.pitch{font:800 clamp(26px,3.6vw,44px)/1.08 var(--body);letter-spacing:-.02em;margin:0;text-wrap:balance}
+.pitch em{font-style:normal;color:var(--blue)}
+.sub{max-width:36em;margin:18px 0 0;font-size:18px}
+.open{display:flex;gap:12px;align-items:flex-start;margin-top:26px;padding:14px 16px;background:var(--ink);color:var(--paper);font-weight:600;max-width:36em}
+.open i{flex:none;width:12px;height:12px;border-radius:50%;background:#6f8bff;margin-top:7px}
+.open a{color:#fff;text-underline-offset:3px}
+.proof{background:var(--blue);color:#fff;padding:22px 24px 8px;margin:0}
+.proof .label{color:#c9d2ff;margin-bottom:6px}
+.proof dl{margin:0}
+.proof div{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:16px;align-items:center;padding:13px 0;border-top:1px solid rgba(255,255,255,.35)}
+.proof dt{font:400 clamp(40px,4.6vw,58px)/.95 var(--display);white-space:nowrap;min-width:2.6em}
+.proof dd{margin:0;font-size:15.5px;line-height:1.35}
+.proof dd b{display:block;font-weight:800}
+@media (max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.name .last{text-align:left}}
+@media (max-width:560px){.top .wide{display:none}}
+</style>
+<header class="wrap">
+  <div class="top">
+    <span class="label">Product manager · Denver, Colorado</span>
+    <nav class="label" aria-label="Sections">
+      <a href="#side-a">Side A<span class="wide">: Product</span></a>
+      <a href="#side-b">Side B<span class="wide">: Studio</span></a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <h1 class="name"><span>Dave</span><span class="last">Ransom</span></h1>
+  <div class="hero">
+    <div>
+      <p class="pitch">I build products for <em>musicians</em> and for <em>classrooms</em>. I have worked in both, as a teacher and as a mixing engineer.</p>
+      <p class="sub">15+ years in product at Apple and startups. Before that I taught middle school in Houston. Today I also run a mixing and mastering studio, so I know the people who use music and learning products.</p>
+      <p class="open"><i aria-hidden="true"></i><span>Open to product roles at music, creator and education companies. <a href="#contact">Get in touch</a></span></p>
+    </div>
+    <aside class="proof" aria-label="Proof at a glance">
+      <div class="label" style="display:block;border:0;padding:0 0 8px">The short version</div>
+      <dl>
+        <div><dt>30%</dt><dd><b>Projected lift in revenue per user</b>Splice, subscription tiers redesigned</dd></div>
+        <div><dt>50%</dt><dd><b>Rise in retention</b>Earbuds, after its first GenAI feature</dd></div>
+        <div><dt>2.5→4.5</dt><dd><b>App Store stars</b>Earbuds, with 10x the review volume</dd></div>
+        <div><dt>60,000+</dt><dd><b>People on each of 13 web apps</b>Apple, AppleCare performance tools</dd></div>
+      </dl>
+    </aside>
+  </div>
+</header>
+
+<style>
+.side{border-top:3px solid var(--rule)}
+.side-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:clamp(22px,3.5vw,40px) 0 14px}
+.side-head h2{font:400 clamp(64px,11vw,150px)/.85 var(--display);text-transform:uppercase;margin:0}
+.side-head h2 small{font-size:.42em;color:var(--blue);margin-left:.25em;letter-spacing:.01em}
+.key{text-align:right;color:var(--soft);max-width:22em}
+.tracks{list-style:none;margin:0;padding:0}
+.track{display:grid;grid-template-columns:4.2rem minmax(0,1fr) 7.5rem;gap:0 clamp(14px,2.4vw,32px);padding:24px 0 26px;border-top:1px solid var(--rule)}
+.no{font:400 40px/1 var(--display);color:var(--blue)}
+.time{font:400 40px/1 var(--display);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.time small{display:block;font:800 11px/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-top:6px;white-space:normal}
+.track h3{font:800 clamp(24px,2.8vw,32px)/1.1 var(--body);letter-spacing:-.02em;margin:0}
+.role{margin:5px 0 0;font-weight:600;color:var(--soft)}
+.track ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:9px;max-width:42em}
+.track li{padding-left:20px;position:relative}
+.track li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:3px;background:var(--blue)}
+.track li b{font-weight:800}
+.more{display:inline-block;margin-top:14px;font-weight:800;color:var(--blue);text-underline-offset:4px}
+.b{background:var(--blue);color:#fff;border-top:0}
+.b .side-head h2 small{color:#c9d2ff}
+.b .key,.b .role,.b .time small{color:#d5dcff}
+.b .track{border-color:rgba(255,255,255,.45)}
+.b .no{color:#fff}
+.b .track li::before{background:#fff}
+.b .more{color:#fff}
+.b a:focus-visible{outline-color:#fff}
+@media (max-width:640px){
+  .track{grid-template-columns:3rem minmax(0,1fr)}
+  .no{font-size:32px}
+  .time{grid-column:2;grid-row:1;text-align:left;font-size:26px;color:inherit;margin-bottom:8px;display:flex;gap:10px;align-items:baseline}
+  .time small{display:inline;margin:0}
+  .track>div{grid-column:2}
+  .key{text-align:left}
+}
+</style>
+<main>
+<section class="side" id="side-a">
+  <div class="wrap">
+    <div class="side-head">
+      <h2>Side A<small>Product</small></h2>
+      <p class="label key">Running times are years:months in the job</p>
+    </div>
+    <ol class="tracks">
+      <li class="track">
+        <span class="no" aria-hidden="true">A1</span>
+        <div>
+          <h3>Teach For America</h3>
+          <p class="role">Middle school teacher, then program director · Houston</p>
+          <ul>
+            <li>Taught 6th grade social studies and 8th grade English to 250+ students. Reading ability grew an average of <b>1.8 years in one school year</b>.</li>
+            <li>Coached 44 teachers across four districts. Built a goal-setting and data-tracking system later used by <b>331 teachers</b>.</li>
+          </ul>
+        </div>
+        <span class="time">3:00<small>yrs:mos</small></span>
+      </li>
+      <li class="track">
+        <span class="no" aria-hidden="true">A2</span>
+        <div>
+          <h3>Apple</h3>
+          <p class="role">Technical support advisor to product manager · Austin · promoted 7 times</p>
+          <ul>
+            <li>Shipped Insights, a macOS app for AppleCare managers. It used machine learning to <b>cut planning time 50%</b>.</li>
+            <li>Owned <b>13 global web apps</b> holding AppleCare's performance metrics, each used by <b>60,000+ people</b>.</li>
+            <li>Built AppleCare's global transaction monitoring program, adopted by <b>50+ businesses</b>, and led more than 15 quality program rollouts.</li>
+          </ul>
+        </div>
+        <span class="time">12:09<small>yrs:mos</small></span>
+      </li>
+      <li class="track">
+        <span class="no" aria-hidden="true">A3</span>
+        <div>
+          <h3>Earbuds</h3>
+          <p class="role">Head of Product · social music listening app</p>
+          <ul>
+            <li>Built and led a team of designers, engineers and QA. Shipped new iOS and Android apps in <b>8 months with no ad spend</b>.</li>
+            <li>Shipped Earbot, an AI playlist curator and the company's first GenAI feature. Retention and DAU/MAU <b>rose 50%</b>.</li>
+            <li>Raised the App Store rating <b>from 2.5 to 4.5 stars</b> and grew review volume 10x.</li>
+          </ul>
+          <a class="more" href="https://www.axios.com/local/austin/2023/10/26/austin-based-music-app-integrates-generative-ai" target="_blank" rel="noopener">Axios on the AI assistant ↗</a>
+        </div>
+        <span class="time">1:09<small>yrs:mos</small></span>
+      </li>
+      <li class="track">
+        <span class="no" aria-hidden="true">A4</span>
+        <div>
+          <h3>Splice</h3>
+          <p class="role">Principal Product Manager, Growth · sounds and tools for music makers</p>
+          <ul>
+            <li>Redesigned subscription tiers using Kano, conjoint and Van Westendorp research, projected to raise average revenue per user <b>30%</b>.</li>
+            <li>Designed a reverse trial, personalized onboarding, new exit surveys and upsell moments, projected to raise trial-to-paid and tier-upgrade conversion <b>25%</b>.</li>
+            <li>Built one roadmap across all of Splice's product surfaces.</li>
+          </ul>
+        </div>
+        <span class="time">0:06<small>yrs:mos</small></span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="side b" id="side-b">
+  <div class="wrap">
+    <div class="side-head">
+      <h2>Side B<small>Studio</small></h2>
+      <p class="label key">Where I do the user's job</p>
+    </div>
+    <ol class="tracks">
+      <li class="track">
+        <span class="no" aria-hidden="true">B1</span>
+        <div>
+          <h3>Mixing and mastering</h3>
+          <p class="role">Owner and audio engineer · Denver, working remotely with artists anywhere</p>
+          <ul>
+            <li>A full-time studio. I take artists' projects from raw session files to final master, mostly for singer-songwriters.</li>
+            <li>Pro Tools certified. I work mainly in Logic Pro and Luna.</li>
+            <li>I also do sound design for animated films. <a href="https://www.instagram.com/reel/DbzHAnXhLeG/" target="_blank" rel="noopener">Watch an example on Instagram ↗</a></li>
+          </ul>
+          <a class="more" href="https://www.daveransom.com/services" target="_blank" rel="noopener">Hear before-and-after mixes ↗</a>
+        </div>
+        <span class="time"><span id="studio-time">2:10</span><small>yrs:mos, still running</small></span>
+      </li>
+      <li class="track">
+        <span class="no" aria-hidden="true">B2</span>
+        <div>
+          <h3>Bring Melodies to Life</h3>
+          <p class="role">Cofounder · a program of Purple Songs Can Fly</p>
+          <ul>
+            <li>A remote songwriting program purpose-built for high-risk families in the bone marrow transplant unit at Texas Children's Hospital.</li>
+          </ul>
+          <a class="more" href="https://www.purplesongscanfly.org" target="_blank" rel="noopener">Purple Songs Can Fly ↗</a>
+        </div>
+        <span class="time">60+<small>songs so far</small></span>
+      </li>
+      <li class="track">
+        <span class="no" aria-hidden="true">B3</span>
+        <div>
+          <h3>My own records</h3>
+          <p class="role">Singer, songwriter and guitarist · Texas and Colorado</p>
+          <ul>
+            <li><i>Safe From the Day</i>, album, 2008. Singles <i>Our Wedding Day</i> and <i>Sounds Like Us</i>, 2015.</li>
+            <li>Featured on <i>Back In Your Arms</i>, 2014, and <i>Love Me Anyway</i>, 2021.</li>
+          </ul>
+          <a class="more" href="https://music.apple.com/us/artist/dave-ransom/276790944" target="_blank" rel="noopener">Listen on Apple Music ↗</a>
+        </div>
+        <span class="time">20+<small>years performing and recording</small></span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.notes{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,72px);padding-top:clamp(36px,6vw,72px);padding-bottom:clamp(36px,6vw,72px)}
+.notes h2{font:400 clamp(40px,5.5vw,68px)/.9 var(--display);text-transform:uppercase;margin:0 0 18px}
+.notes p{margin:0 0 14px;max-width:34em;font-size:18px}
+.credits{margin:0;border-top:3px solid var(--rule)}
+.credits div{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.credits dt{padding-top:3px}
+.credits dd{margin:0;font-size:15.5px}
+@media (max-width:820px){.notes{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap notes" aria-labelledby="notes-h">
+  <div>
+    <h2 id="notes-h">Liner notes</h2>
+    <p>I started in a Houston classroom. I spent nearly 13 years at Apple, the last five as a product manager. Then I led product at a music startup and growth at Splice.</p>
+    <p>Now I mix records for working songwriters. When I pick up a music or learning product, I have already had the user's job. I know what a teacher has time for at 7 a.m. and what an artist needs from a tool at midnight.</p>
+    <p>My strongest work is subscription growth, pricing and packaging, experimentation and applied AI.</p>
+  </div>
+  <dl class="credits">
+    <div><dt class="label">Research</dt><dd>User interviews, jobs to be done, survey design, Kano, conjoint, Van Westendorp</dd></div>
+    <div><dt class="label">Growth</dt><dd>Funnels, A/B testing, pricing and packaging, onboarding, retention, lifecycle messaging</dd></div>
+    <div><dt class="label">Delivery</dt><dd>Agile, roadmaps, OKRs, prototyping</dd></div>
+    <div><dt class="label">AI</dt><dd>Shipped GenAI and machine learning features</dd></div>
+    <div><dt class="label">Education</dt><dd>BS, Magazine Journalism, Boston University, summa cum laude</dd></div>
+  </dl>
+</section>
+</main>
+
+<style>
+.contact{background:var(--ink);color:var(--paper)}
+.contact .wrap{padding-top:clamp(36px,6vw,72px);padding-bottom:clamp(28px,4vw,44px)}
+.contact h2{font:400 clamp(52px,10vw,140px)/.9 var(--display);text-transform:uppercase;margin:0;color:#fff}
+.contact h2 span{color:#7d95ff;display:block}
+.contact p{max-width:34em;font-size:18px;margin:20px 0 0}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px;margin-top:30px;border-top:1px solid rgba(255,255,255,.5)}
+.way{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.5);min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.way .label{flex-basis:100%;margin:0}
+.way .label{color:#aab8ff;display:block}
+.way a{font:800 clamp(17px,1.7vw,20px)/1.25 var(--body);color:#fff;text-underline-offset:5px;overflow-wrap:anywhere}
+.copy{font:800 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:var(--paper);border:0;padding:8px 10px;cursor:pointer;vertical-align:middle}
+.copy:hover{background:#fff}
+.contact a:focus-visible,.contact button:focus-visible{outline-color:#fff}
+.foot{margin-top:28px;font-size:13.5px;color:#b9b4a8}
+</style>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Hiring? <span>Write to me.</span></h2>
+    <p>If you are building for musicians, creators, students or teachers and need a product manager, I would like to hear what you are working on.</p>
+    <div class="ways">
+      <div class="way"><span class="label">Email</span><a href="mailto:dave@daveransom.com">dave@daveransom.com</a><button class="copy" type="button" id="copy-email">Copy</button></div>
+      <div class="way"><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/daveransom" target="_blank" rel="noopener">linkedin.com/in/daveransom ↗</a></div>
+      <div class="way"><span class="label">Studio and music</span><a href="https://www.daveransom.com" target="_blank" rel="noopener">daveransom.com ↗</a></div>
+    </div>
+    <p class="foot">Dave Ransom · Denver, Colorado. Figures marked projected were forecasts at the time of the work.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Studio running time: whole months since February 2024.
+  var el=document.getElementById('studio-time');
+  try{
+    var now=new Date(), m=(now.getFullYear()-2024)*12+(now.getMonth()-1);
+    if(el&&m>=34){el.textContent=Math.floor(m/12)+':'+String(m%12).padStart(2,'0');}
+  }catch(e){}
+  var btn=document.getElementById('copy-email');
+  if(btn){btn.addEventListener('click',function(){
+    var done=function(t){btn.textContent=t;setTimeout(function(){btn.textContent='Copy';},1800);};
+    try{navigator.clipboard.writeText('dave@daveransom.com').then(function(){done('Copied');},function(){done('Select the address');});}
+    catch(e){done('Select the address');}
+  });}
+})();
+</script>
+</body>
+</html>
